@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
-  selector: 'app-tecnologia-emergente-jahir-salgado',
-  templateUrl: './tecnologia-emergente-jahir-salgado.component.html',
-  styleUrls: ['./tecnologia-emergente-jahir-salgado.component.css']
+  selector: 'app-root',
+  standalone: true,
+  imports: [RouterOutlet],
+  templateUrl: './app.component.html',
+  styleUrl: './app.component.css'
 })
-export class TecnologiaEmergente_JahirSalgadoComponent {
-  tecnologia = 'Inteligencia Artificial';
-  descripcion = 'La Inteligencia Artificial permite a las máquinas aprender y tomar decisiones.';
+export class AppComponent {
+  title = 'Prueba1_62221026';
 }
